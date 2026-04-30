@@ -1,0 +1,33 @@
+{
+  "name": "job-ai-assistant",
+  "version": "1.0.0",
+  "description": "Smart Job Application Assistant - AI-powered resume optimizer and cover letter generator",
+  "main": "app.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "ai",
+    "resume",
+    "job",
+    "cover-letter",
+    "ats"
+  ],
+  "author": "Helna",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "openai": "^6.34.0",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.20.0"
+  }
+}
