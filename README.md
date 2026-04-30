@@ -2,7 +2,7 @@
 
 JobIQ is an AI-powered platform designed to optimize your job application process. It helps you analyze your resume against job descriptions, calculate ATS (Applicant Tracking System) match scores, generate personalized cover letters, and track your job applications—all in one place.
 
-![JobIQ Preview](https://via.placeholder.com/1200x600?text=JobIQ+Smart+Job+Assistant+Dashboard) <!-- Replace with a real screenshot if available -->
+![JobIQ Preview](client/src/assets/dashboard_preview.png)
 
 ## ✨ Features
 
